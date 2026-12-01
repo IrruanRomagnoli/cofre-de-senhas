@@ -1,0 +1,5 @@
+<resources>
+    <!-- Tema base. As cores reais da interface são definidas no Compose
+         (MaterialTheme/darkColorScheme em MainActivity). -->
+    <style name="Theme.CofreSenhas" parent="Theme.Material3.DayNight.NoActionBar" />
+</resources>

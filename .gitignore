@@ -1,0 +1,11 @@
+# Caminhos de exclusão do projeto
+/.gradle/
+/app/build/
+/build/.DS_Store
+
+.idea/
+local.properties
+google-services.json
+*.jks
+*.keystore
+.DS_Store
